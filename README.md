@@ -4,6 +4,10 @@ Smart Properties App is a multi-tenant web application for Smart Properties SaaS
 
 It supports controlled and traceable business logic experimentation through workspaces, auditing, caching, sandboxing, and fast execution strategies such as pre-compilation and JIT. By promoting a single source of truth for business rules and enabling multi-platform integration through SDKs, the platform improves reuse, consistency, and the speed of implementing, validating, and publishing changes.
 
+**Video demo for Microsoft Hackthon 2026:**
+
+[![Check this video demo for Microsoft Hackthon 2026](https://img.youtube.com/vi/jUr-i2tgkr0/0.jpg)](https://www.youtube.com/watch?v=jUr-i2tgkr0)
+
 ## Goal for This App
 
 Develop the multi-tenant web application with users, roles, workspaces, code editor, test case validation, and generative AI assistance.
@@ -45,8 +49,8 @@ Develop the multi-tenant web application with users, roles, workspaces, code edi
 
 ## Related repositories
 
-- Smart Properties API: https://github.com/edsoncn/smart-properties-api
-- Smart Properties Compiler: https://github.com/edsoncn/smart-properties-compiler
+- Smart Properties API (Generative AI integration): https://github.com/edsoncn/smart-properties-api
+- Smart Properties Compiler (DSL): https://github.com/edsoncn/smart-properties-compiler
 - Smart Properties Web Demo: https://github.com/edsoncn/smart-properties-web-demo
 
 ## Available Scripts
